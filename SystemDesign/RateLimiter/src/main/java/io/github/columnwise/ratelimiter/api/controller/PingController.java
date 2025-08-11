@@ -14,6 +14,6 @@ public class PingController {
 	@GetMapping("/ping")
 	@RateLimited
 	public ResponseEntity<PingResponse> ping() {
-		return ResponseEntity.ok(PingResponse.builder().message("hi").build());
+		return ResponseEntity.ok(PingResponse.builder().message("pong").build());
 	}
 }
