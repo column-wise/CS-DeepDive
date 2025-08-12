@@ -11,13 +11,13 @@ Java 기반으로 컴퓨터공학 핵심 개념을 직접 구현한 학습형 �
 |--------------------|----------------------|----------------------------------------|----------|
 | **DataStructure**  | **Linear**           |                                        |          |
 |                    |                      | **LinkedList**                         |          |
-|                    |                      | ├─ CircularDoublyLinkedList.java       | ✅       |
-|                    |                      | ├─ DoublyLinkedList.java               | ✅       |
-|                    |                      | ├─ DummyNodeLinkedList.java            | ✅       |
-|                    |                      | └─ SimpleLinkedList.java               | ✅       |
+|                    |                      | ├─ CircularDoublyLinkedList            | ✅       |
+|                    |                      | ├─ DoublyLinkedList                    | ✅       |
+|                    |                      | ├─ DummyNodeLinkedList                 | ✅       |
+|                    |                      | └─ SimpleLinkedList                    | ✅       |
 |                    |                      | **Stack**                              |          |
-|                    |                      | ├─ ArrayStack.java                     | ✅       |
-|                    |                      | └─ LinkedListStack.java                | ✅       |
+|                    |                      | ├─ ArrayStack                          | ✅       |
+|                    |                      | └─ LinkedListStack                     | ✅       |
 |                    | **NonLinear**        |                                        |          |
 |                    |                      | **B-Tree**                             | ✅       |
 |                    |                      | **Segment Tree**                       | ✅       |
@@ -34,6 +34,8 @@ Java 기반으로 컴퓨터공학 핵심 개념을 직접 구현한 학습형 �
 |                    | **OS**               | **Process Schedule**                   |          |
 |                    |                      | ├─ Round-Robin                         | ☐ 예정    |
 |                    |                      | └─ MLFQ                                | ☐ 예정    |
+| **SystemDesign**   | **Rate Limiter**     |                                        |           |
+|                    |                      | **Moving Window Logging**              | ✅       |
 | **Network**        | -                    | **DHCP**                               | ✅       |
 |                    |                      | ├─ Discover                            | ✅       |
 |                    |                      | ├─ Offer                               | ✅       |
